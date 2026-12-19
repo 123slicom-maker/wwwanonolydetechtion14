@@ -5,7 +5,9 @@ Arduino UNO Q + Modulino(R) MOVEMENT | โรงเรียนวังน้�
 ## โครงสร้างโฟลเดอร์
 | ไฟล์ / โฟลเดอร์ | หน้าที่ |
 | --- | --- |
-| `index.html`, `app.js`, `styles.css`, `world-map-data.js`, `assets/` | หน้าเว็บแดชบอร์ด (เปิดผ่าน GitHub Pages ได้ทันที) |
+| `index.html` | หน้าเว็บแดชบอร์ดแบบไฟล์เดียว (รวม CSS, JS และรูปทุกภาพฝังในไฟล์) เปิดผ่าน GitHub Pages ได้ทันที รูปไม่หาย |
+| `assets/` | ไฟล์รูปต้นฉบับ (โลโก้, รูปคณะผู้จัดทำ, รูปครูที่ปรึกษา) |
+| `source/` | ซอร์สโค้ดแบบแยกไฟล์ (`index.html`, `app.js`, `styles.css`, `world-map-data.js`, `assets/`) สำหรับแก้ไขต่อ |
 | `ArduinoAppLab07/` | โปรเจกต์สำหรับ Arduino App Lab (sketch + python + web UI) |
 
 ## เปิดหน้าเว็บบน GitHub Pages
